@@ -1,0 +1,13 @@
+# EduSRC crawler config.
+# Sensitive values can also be placed in .env; .env and environment variables
+# override these values.
+
+cookie: ""
+user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+
+request_timeout: 15
+retry_times: 3
+retry_interval: 2
+min_delay: 1
+max_delay: 3
+crawl_post_detail: true

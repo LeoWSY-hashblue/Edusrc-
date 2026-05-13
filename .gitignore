@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+
+crawler.log
+data/*.csv
+data/*.out
+data/*.err
+data/*.bak
+data/*-bak.csv
+data/*
+!data/.gitkeep
